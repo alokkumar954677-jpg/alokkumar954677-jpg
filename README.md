@@ -26,16 +26,16 @@
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alokkumar954677-jpg&theme=radical" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=alokkumar954677-jpg&theme=radical" />
 </div>
-## 🏆 GitHub Trophies
+
+
+
+## ✍️ Developer Quote
+
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=alokkumar954677-jpg&theme=radical&no-frame=true&no-bg=true&margin-w=10" />
+
+<img src="./developer-quote.png" width="100%" alt="Martin Fowler - Technical Debt Quote"/>
+
 </div>
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=alokkumar954677-jpg&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 ![Profile Views](https://komarev.com/ghpvc/?username=alokkumar954677-jpg&label=Profile%20Views&color=blueviolet&style=for-the-badge)
