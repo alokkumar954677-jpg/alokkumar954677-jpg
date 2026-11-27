@@ -29,12 +29,12 @@
 
 
 
-## ✍️ Developer Quote
+## 🔥 Never Give Up
 
 <div align="center">
-
-<img src="./developer-quote.png" width="100%" alt="Martin Fowler - Technical Debt Quote"/>
-
+  <img src="./motivation-quote.png.png"
+       width="100%"
+       alt="Never Give Up - Believe, Keep Trying, Keep Growing"/>
 </div>
 
 ---
