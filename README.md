@@ -5,7 +5,8 @@
 </div>
 # 💫 About Me:
 
-👋 Hi, I'm **Alok Kumar**, a B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning.<br><br>- 🎓 B.Tech CSE (AI & ML).<br>- 💻 Learning Python, Data Structures & Algorithms.<br>- 🤖 Exploring Machine Learning, Deep Learning & Artificial Intelligence.<br>- 🗄️ Working with MySQL, Git & GitHub.<br>- 🚀 Building real-world projects and improving my problem-solving skills.<br>- 🎯 Goal: Become a Job-Ready AI/ML Engineer.<br><br>### 💻 Tech Stack<br>Python | C | MySQL | Machine Learning | Git | GitHub| Artificial Intelligence (AI)| Deep Learning| Generative AI |<br>### 📫 Connect With Me<br>- LinkedIn: www.linkedin.com/in/alok-kumar89<br>- GitHub: https://github.com/alokkumar954677-jpg
+👋 Hi, I'm **Alok Kumar**, a B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning.<br><br>- 
+💻 Learning Python, Data Structures & Algorithms.<br>- 🤖 Exploring Machine Learning, Deep Learning & Artificial Intelligence.<br>- 🗄️ Working with MySQL, Git & GitHub.<br>- 🚀 Building real-world projects and improving my problem-solving skills.<br>- 🎯 Goal: Become a Job-Ready AI/ML Engineer.<br><br>### 💻 Tech Stack<br>Python | C | MySQL | Machine Learning | Git | GitHub| Artificial Intelligence (AI)| Deep Learning| Generative AI |<br>### 📫 Connect With Me<br>- LinkedIn: www.linkedin.com/in/alok-kumar89<br>- GitHub: https://github.com/alokkumar954677-jpg
 
 
 ## 🌐 Socials:
